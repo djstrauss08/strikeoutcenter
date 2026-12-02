@@ -2,7 +2,7 @@
 
 This directory contains the public JSON API endpoints for MLB strikeout props data.
 
-## Generated: Monday, November 30, 2026 at 11:23 PM EST
+## Generated: Wednesday, December 02, 2026 at 02:30 AM EST
 
 ## Files:
 - `index.html` - API documentation
